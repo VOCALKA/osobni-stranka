@@ -1,0 +1,238 @@
+:root {
+  --bg-page: #f4f6f8;
+  --bg-card: #ffffff;
+  --text-main: #111827;
+  --text-muted: #4b5563;
+  --accent: #005fcc;
+  --border-color: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  overflow-wrap: break-word; 
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+
+.site-header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+}
+
+.site-header p {
+  margin: 0 0 1.25rem;
+  color: var(--text-muted);
+}
+
+.site-header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.site-header nav a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-header nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 100%;
+  max-width: 60rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+
+.card h2, .card h3 {
+  margin-top: 0;
+}
+
+#projekty {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+#projekty h2 {
+  margin-bottom: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+caption {
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+
+
+@media (min-width: 40em) {
+  .site-header {
+    padding: 2rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 60em) {
+  main {
+    max-width: 65rem;
+  }
+}
+
+@media (min-width: 80em) {
+  main {
+    max-width: 75rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #111827;
+    --bg-card: #1f2937;
+    --text-main: #f9fafb;
+    --text-muted: #d1d5db;
+    --accent: #60a5fa;
+    --border-color: #374151;
+  }
+
+  .skip-link {
+    color: #111827;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --bg-page: #ffffff;
+    --bg-card: #ffffff;
+    --text-main: #000000;
+    --text-muted: #000000;
+    --accent: #003399;
+    --border-color: #000000;
+  }
+
+  .card, table {
+    border-width: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none;
+    transition: none;
+    scroll-behavior: auto;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    opacity: 1;
+  }
+}
+
+@media (forced-colors: active) {
+  .card, table, img {
+    border: 2px solid;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent); 
+  outline-offset: 3px;        
+  border-radius: 0.125rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: -10rem;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+
+.skip-link:focus-visible {
+  top: 1rem; 
+  outline: 3px solid var(--text-main);
+  outline-offset: 2px;
+}
+
+#obsah:focus {
+  outline: none;
+}
+
+#projekty a {
+  display: block;
+  margin-bottom: 1rem; 
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
