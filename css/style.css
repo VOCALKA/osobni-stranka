@@ -193,14 +193,39 @@ footer {
     --bg-card: #ffffff;
     --text-main: #000000;
     --text-muted: #000000;
-    --accent: #003399;
+    --accent: #002b80;
     --border-color: #000000;
   }
 
-  .card, table {
-    border-width: 2px;
+  body, .site-header, .card {
+    background-image: none;
+  }
+
+  .card, table, th, td {
+    border: 2px solid var(--border-color);
+  }
+
+  a, .site-header nav a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
   }
 }
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg-page: #000000;
+    --bg-card: #000000;
+    --text-main: #ffffff;
+    --text-muted: #ffffff;
+    --accent: #99c2ff;
+    --border-color: #ffffff;
+  }
+
+  .skip-link {
+    color: #000000;
+  }
+}
+
 
 @media (prefers-reduced-motion: reduce) {
   * {
