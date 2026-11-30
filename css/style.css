@@ -12,6 +12,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -30,6 +34,13 @@ a:hover {
   text-decoration: none;
 }
 
+a, .card {
+  transition: transform 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-0.2rem);
+}
 
 .site-header {
   background-color: var(--bg-card);
@@ -124,9 +135,6 @@ footer {
   font-size: 0.9rem;
 }
 
-
-
-
 @media (min-width: 40em) {
   .site-header {
     padding: 2rem;
@@ -160,7 +168,6 @@ footer {
   }
 }
 
-
 @media (min-width: 80em) {
   main {
     max-width: 75rem;
@@ -170,7 +177,6 @@ footer {
     width: calc(33.333% - 1rem); 
   }
 }
-
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -226,12 +232,18 @@ footer {
   }
 }
 
-
 @media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none;
-    transition: none;
+  html {
     scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .card:hover {
+    transform: none;
   }
 }
 
