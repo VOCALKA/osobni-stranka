@@ -265,8 +265,24 @@ footer {
 }
 
 @media (forced-colors: active) {
-  .card, table, img {
-    border: 2px solid;
+  .card,
+  .skills-table th,
+  .skills-table td,
+  .site-header,
+  .site-footer,
+  .skip-link {
+    border: 1px solid CanvasText;
+  }
+
+  .skip-link {
+    background: Canvas;
+    color: CanvasText;
+  }
+
+  a:focus-visible,
+  .skip-link:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
   }
 }
 
