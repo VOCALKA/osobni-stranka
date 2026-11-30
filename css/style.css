@@ -125,9 +125,14 @@ footer {
 
 
 
+
 @media (min-width: 40em) {
   .site-header {
     padding: 2rem;
+  }
+
+  .site-header nav ul {
+    gap: 2rem; 
   }
 
   .card {
@@ -139,13 +144,32 @@ footer {
   main {
     max-width: 65rem;
   }
+
+  #projekty {
+    flex-direction: row; 
+    flex-wrap: wrap;
+  }
+
+  #projekty h2 {
+    width: 100%; 
+  }
+
+  #projekty .card {
+    width: calc(50% - 0.75rem); 
+  }
 }
+
 
 @media (min-width: 80em) {
   main {
     max-width: 75rem;
   }
+
+  #projekty .card {
+    width: calc(33.333% - 1rem); 
+  }
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
