@@ -2,6 +2,8 @@
 
 Osobní portfolio vytvořené s důrazem na sémantické HTML, responzivní design a přístupnost podle WCAG 2.2 (úroveň AA).
 
+**Nasazená verze:** https://vocalka.github.io/osobni-stranka/
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
