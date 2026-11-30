@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
+
   <title>Kryštof Vocílka – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -31,7 +31,7 @@
       <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
            a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
       -->
-      <p>Student SPŠE ječná.</p>
+      <p>Student SPŠE Ječná.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
@@ -40,7 +40,19 @@
       <article class="card">
         <h3>Progres</h3>
         <p>Jednoduchá a přehledná desktopová aplikace v jazyce Java, určená k vytváření tréninkových plánů a řízení následného odpočítávání během cvičení. Aplikace využívá grafické uživatelské rozhraní Swing, ukládá data do textových souborů a zahrnuje informace o potravinách.</p>
-        <a href="https://github.com/VOCALKA/progres">Progres - GITHUB</a>
+        <p><a href="https://github.com/VOCALKA/progres">Progres - GITHUB</a></p>
+        <img src="img/Progres.png" alt="Ukázka rozhraní aplikace Progres">
+      </article>
+      <article class="card">
+        <h3>Pavla a Létající Boty</h3>
+        <p>Pavla a Létající Boty je textová adventura, kde hrajete za stařenku Pavlu, která po 99 dnech na moři konečně dorazila na záhadný ostrov uprostřed Tichého oceánu. Vaším úkolem je prozkoumat ostrov, pomoci tajemným a zakletým postavám, sbírat předměty a nakonec získat legendární létající boty. Hra kombinuje průzkum, logické úkoly, interakci s NPC a pozorné naslouchání prostředí.</p>
+        <p><a href="https://github.com/VOCALKA/game">Pavla a Létající Boty - GITHUB</a></p>
+        <img src="img/SAB.png" alt="Ukázka ze hry Pavla a Létající Boty">
+      </article>
+      <article class="card">
+        <h3>IRda dekodér</h3>
+        <p>Kompaktní modul, který zachytí infračervený paprsek z dálkového ovladače, identifikuje jeho komunikační protokol a převede kód tlačítka do zvoleného datového formátu. Je vybaven fyzickým tlačítkem a integrovaným IR vysílačem, díky čemuž dokáže uložený signál kdykoliv znovu odvysílat a ovládané zařízení na dálku zapnout.</p>
+        <img src="img/IRDekoder.png" alt="Schéma zapojení IR dekodéru">
 
       </article>
     </section>
@@ -60,23 +72,30 @@
             <th scope="row">HTML</th>
             <td>Standard</td>
           </tr>
-        </tbody>
-        <tbody>
           <tr>
             <th scope="row">JAVA</th>
-            <td>Expert</td>
+            <td>Standard</td>
+          </tr>
+          <tr>
+            <th scope="row">C#</th>
+            <td>Standard</td>
+          </tr>
+          <tr>
+            <th scope="row">Unity</th>
+            <td>Standard</td>
           </tr>
         </tbody>
       </table>
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
-      <h2 id="kontakt-nadpis">Kontakt</h2>
-      <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:vocilka@spsejecna.cz">vocilka@spsejecna.cz</a></p>
-      </address>
-    </section>
+  <h2 id="kontakt-nadpis">Kontakt</h2>
+  <address>
+    <p>E-mail: <a href="mailto:vocilka@spsejecna.cz">vocilka@spsejecna.cz</a></p>
+    <p>GitHub: <a href="https://github.com/VOCALKA">github.com/VOCALKA</a></p>
+  </address>
+</section>
+
 
   </main>
 
