@@ -7,9 +7,9 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Lighthouse (Accessibility) | 88 / 100 | 100 / 100 |
+| WAVE (Errors a Contrast Errors) | 2 Errors, 3 Contrast Errors | 0 Errors, 0 Contrast Errors (0 Alerts) |
+| Test klávesnicí | Chybějící fokus a přetékání na 320 px | Plně průchozí přes Tab / Shift+Tab, funkční skip-link |
 
 ## Nalezené problémy a jejich opravy
 
