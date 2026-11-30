@@ -325,3 +325,9 @@ img {
   max-width: 100%;
   height: auto;
 }
+.site-header nav a,
+#kontakt a {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+}
