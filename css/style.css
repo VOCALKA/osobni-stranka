@@ -43,7 +43,6 @@ a, .card {
 }
 
 .site-header {
-  background-color: var(--bg-card);
   border-bottom: 1px solid var(--border-color);
   padding: 1.5rem 1rem;
   text-align: center;
@@ -89,10 +88,15 @@ main {
 }
 
 .card {
-  background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 0.5rem;
   padding: 1.25rem;
+}
+
+/* ZÁKLADNÍ PRŮHLEDNOST A ROZOSTŘENÍ (musí být tady nahoře před @media) */
+.site-header, .card {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
 }
 
 .card h2, .card h3 {
@@ -191,6 +195,10 @@ footer {
   .skip-link {
     color: #111827;
   }
+
+  .site-header, .card {
+    background-color: rgba(31, 41, 55, 0.85);
+  }
 }
 
 @media (prefers-contrast: more) {
@@ -205,8 +213,10 @@ footer {
 
   body, .site-header, .card {
     background-image: none;
+    background-color: var(--bg-card);
+    backdrop-filter: none;
   }
-
+  
   .card, table, th, td {
     border: 2px solid var(--border-color);
   }
@@ -248,8 +258,9 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  .card {
-    opacity: 1;
+  .site-header, .card {
+    background-color: var(--bg-card);
+    backdrop-filter: none;
   }
 }
 
