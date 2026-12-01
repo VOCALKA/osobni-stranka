@@ -14,6 +14,8 @@
 | --- | --- | --- | --- |
 | Odkazy v navigaci a kontaktech měly malou klikací plochu pro dotykové ovládání | Ruční kontrola | `95d0a68` | 2.5.8 |
 | Dlouhé odkazy a buňky tabulky mohly při zvětšení rozestupů textu přetéct | DevTools | `217a79c` | 1.4.12 |
+| Prvek se zaměřením mohl být při posunu stránky příliš blízko horního okraje | Test klávesnicí | `6d8f12b` | 2.4.11 |
+
 
 
 ## Test media rules
